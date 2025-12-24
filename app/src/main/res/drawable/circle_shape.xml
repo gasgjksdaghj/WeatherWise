@@ -1,0 +1,8 @@
+<!-- circle_shape.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@android:color/white" /> <!-- 背景颜色，可以替换 -->
+    <stroke
+        android:width="4dp"
+        android:color="@color/red" /> <!-- 可选：圆形边框 -->
+</shape>
